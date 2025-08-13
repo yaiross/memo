@@ -1,0 +1,8 @@
+@import '@/styles/mixins.scss';
+
+.formError {
+  @include row;
+  gap: calc(var(--app-gap) / 4);
+  font-size: 14px;
+  color: var(--error-color);
+}

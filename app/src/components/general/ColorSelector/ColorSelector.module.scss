@@ -1,0 +1,92 @@
+@import '@/styles/mixins.scss';
+
+.ColorSelector {
+  @include row;
+  font-weight: bold;
+  font-size: 18px;
+  font-weight: 600;
+
+  .colorPalette {
+    @include row;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+
+    .colorIcon {
+      cursor: pointer;
+      height: 24px;
+      width: 24px;
+      border-radius: 50%;
+      overflow: hidden;
+      display: inline-block;
+      border: transparent;
+      margin-left: 4px;
+      margin-right: 4px;
+      padding: 0;
+
+      &:focus {
+        outline: none;
+        box-sizing: border-box;
+        border: 2px solid rgba(255, 255, 255, 0.9);
+        box-shadow: 0 0 0px 2px var(--secondary-color);
+        transition: all 0.2s ease;
+      }
+
+      &.active {
+        outline: none;
+        box-sizing: border-box;
+        border: 2px solid rgba(255, 255, 255, 0.9);
+        box-shadow: 0 0 0px 2px var(--secondary-color);
+        transition: all 0.2s ease;
+      }
+    }
+
+    .rgbColorSelectorContainer {
+      position: relative;
+      height: fit-content;
+      padding: 0;
+      height: 24px;
+      width: 24px;
+
+      .pen {
+        position: absolute;
+        right: 50%;
+        font-size: 12px;
+        top: 50%;
+        transform: translate(50%, -50%);
+        color: rgba(255, 255, 255, 0.950);
+        cursor: pointer;
+
+      }
+
+      .circle {
+        border-radius: 50%;
+        cursor: pointer;
+        width: 100%;
+        height: 100%;
+      }
+
+      .rgbSelector {
+        appearance: none;
+        padding: 0;
+        opacity: 0;
+        height: 0;
+        width: 0;
+        position: absolute;
+        z-index: 10;
+
+        &::-webkit-color-wrapper {
+          padding: 0;
+        }
+
+        &::-webkit-color-swatch {
+          border: 0;
+        }
+      }
+    }
+  }
+
+  .submitColor {
+    margin-right: auto;
+  }
+}

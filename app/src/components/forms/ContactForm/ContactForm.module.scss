@@ -1,0 +1,90 @@
+@import '@/styles/mixins.scss';
+
+.contactForm {
+  --icon-width: 40px;
+  --icon-margin: 12px;
+  --icon-container-size: calc(var(--icon-width) + var(--icon-margin));
+
+  @include panel;
+  @include col;
+  width: 900px;
+  align-items: center;
+  box-shadow: var(--app-box-shadow);
+  padding: 16px 32px;
+  border-radius: 12px;
+  margin-top: 12px;
+
+  .personalDataContainer {
+    @include row;
+    align-items: center;
+
+    .userIcon {
+      height: var(--icon-width);
+      width: var(--icon-width);
+      margin-left: var(--icon-margin);
+    }
+
+    .userNameAndId {
+      @include col;
+      align-items: center;
+      justify-content: center;
+
+      .userMi {
+        color: var(--text-color-weak);
+      }
+    }
+  }
+
+  .entry {
+    @include row;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+
+    .contactPhone {
+      @include row;
+      width: 100%;
+      margin-right: var(--icon-container-size);
+      justify-content: space-between;
+    }
+
+    .workspaceInfo {
+      @include row;
+      align-items: flex-end;
+
+      .workspaceIcon {
+        height: 40px;
+        width: var(--icon-width);
+        margin-left: var(--icon-margin);
+      }
+    }
+
+    .description {
+      width: 100%;
+
+      textarea {
+        min-height: 300px;
+      }
+    }
+  }
+
+  button {
+    width: 200px;
+    height: 40px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    transform: translateY(25%);
+  }
+
+  .submitConfirmation {
+    @include row;
+    gap: 4px;
+    margin-top: 8px;
+    align-items: center;
+    justify-content: center;
+
+    .submittedIcon {
+      color: green;
+    }
+  }
+}

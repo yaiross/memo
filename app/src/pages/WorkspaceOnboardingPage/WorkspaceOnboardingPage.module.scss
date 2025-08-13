@@ -1,0 +1,33 @@
+@import '@/styles/mixins.scss';
+
+.workspaceOnboardingPage {
+  @include row;
+  height: 100%;
+
+  .info {
+    @include center;
+    @include col;
+    flex: 1;
+    background-color: var(--theme-grey-color);
+
+    header {
+      @include col;
+      align-items: center;
+      justify-content: center;
+
+      &:first-child {
+        font-size: 38px;
+      }
+
+      margin-bottom: 24px;
+    }
+
+    .workspaceTitle {
+      margin-top: 12px;
+    }
+  }
+
+  .form {
+    flex: 1;
+  }
+}

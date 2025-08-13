@@ -1,0 +1,78 @@
+@import '@/styles/mixins.scss';
+
+.workspacePage {
+  @include col;
+  width: 100%;
+
+  .tableNavigation {
+    @include row;
+
+    .title {
+      width: fit-content;
+      margin-bottom: -4px;
+      padding: calc(var(--app-margin) / 2);
+      color: var(--text-color);
+      font-size: 20px;
+      font-weight: bold;
+      border-right: 1px solid var(--theme-grey-color);
+      border-radius: var(--app-border-radius) var(--app-border-radius) 0 0;
+      background-color: var(--panel-color);
+    }
+
+    .tabs {
+      @include row;
+      margin-right: var(--app-margin);
+      align-items: center;
+
+      .tab {
+        cursor: pointer;
+        font-weight: 500;
+        font-size: 14px;
+        color: var(--text-color);
+
+        &:not(:first-child) {
+          margin-right: var(--app-margin);
+        }
+
+        &.active {
+          font-weight: bold;
+          color: var(--primary-color);
+        }
+
+        span {
+          margin-right: calc(var(--app-margin) / 4);
+        }
+      }
+    }
+  }
+
+  .departmentsContainer {
+    @include col;
+    padding-top: var(--app-padding);
+
+    .header {
+      font-size: 20px;
+      text-align: center;
+      font-weight: bold;
+      color: var(--text-color);
+    }
+
+    .filter {
+      width: 300px;
+      margin-bottom: calc(var(--app-margin) / 2);
+
+      input {
+        &:focus {
+          border-color: #ccc;
+        }
+      }
+    }
+
+    .departments {
+      width: 100%;
+      display: grid;
+      grid-gap: 40px;
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}

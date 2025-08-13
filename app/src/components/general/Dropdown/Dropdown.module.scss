@@ -1,0 +1,10 @@
+@import '@/styles/mixins.scss';
+
+.dropdown {
+  @include col;
+  z-index: 1000;
+  overflow: auto;
+  border-radius: var(--app-border-radius);
+  background-color: var(--panel-color);
+  box-shadow: 0 10px 20px rgb(100 116 139 / 6%), 0 10px 20px rgb(100 116 139 / 10%);
+}

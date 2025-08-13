@@ -1,0 +1,29 @@
+@import '@/styles/mixins.scss';
+
+.notificationCounter {
+  @include col;
+  position: absolute;
+  top: -32%;
+  right: -56%;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to top right, white, var(--bg-color-primary));
+
+  .inner {
+    @include col;
+    height: 80%;
+    width: 80%;
+    font-size: 12px;
+    text-rendering: optimizeLegibility;
+    font-smooth: always;
+    -webkit-font-smoothing: antianalized;
+    color: white;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    background-color: #FF3C30;
+  }
+}

@@ -1,0 +1,80 @@
+@import '@/styles/mixins.scss';
+
+.topBar {
+  @include row;
+  padding: 0 var(--app-padding);
+  justify-content: space-between;
+  background-color: var(--bg-color-primary);
+
+  .rightNavigation {
+    @include col;
+    padding: calc(var(--app-padding) / 4);
+
+    .appLogo {
+      width: 84px;
+    }
+  }
+
+  .leftNavigation {
+    @include row;
+    align-items: center;
+
+    &>* {
+      margin-right: var(--app-margin);
+    }
+
+    svg {
+      font-size: 24px;
+      border-radius: 50%;
+      color: var(--primary-color);
+      cursor: pointer;
+
+      &:hover {
+        color: var(--text-color-weak);
+      }
+    }
+
+    .notificationsContainer {
+      position: relative;
+
+      .dropdown {
+        position: absolute;
+        top: 16px;
+        left: 12px;
+        min-height: 200px;
+        max-height: 500px;
+        min-width: 200px;
+
+        .notification {
+          @include row;
+          gap: calc(var(--app-gap) / 2);
+          align-items: center;
+          cursor: pointer;
+          padding: calc(var(--app-padding) / 2);
+
+          &:hover {
+            background-color: var(--panel-hover-color);
+          }
+
+          .starIcon {
+            font-size: 14px;
+            color: gold;
+
+            &.seen {
+              color: var(--text-color-weak);
+            }
+          }
+
+          .description {
+            font-weight: bold;
+
+            &.seen {
+              font-weight: normal;
+              color: var(--text-color-weak);
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+@import '@/styles/mixins.scss';
+
+.fieldRepeat {
+  @include row;
+  @include panel;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+
+  .trash {
+    color: #d13e3e;
+    margin-right: 20px;
+    cursor: pointer;
+
+    &:hover {
+      color: #df5353;
+    }
+
+    &.disabled {
+      color: #aaa;
+      cursor: default;
+      user-select: none;
+      pointer-events: none;
+    }
+  }
+}

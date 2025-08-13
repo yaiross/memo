@@ -1,0 +1,92 @@
+@import '@/styles/mixins.scss';
+
+.AdminPage {
+  @include col;
+  margin-top: var(--app-margin);
+  align-items: center;
+  justify-content: center;
+
+  .title {
+    font-size: 48px;
+    font-weight: 600;
+  }
+
+  .grid {
+    @include grid;
+    width: 90%;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 0.3fr 1fr;
+    gap: var(--app-gap);
+    grid-template-areas:
+      "generalOverview generalOverview"
+      "ticketOverview workspaceOverview";
+    margin-top: calc(var(--app-margin) * 2);
+
+    .generalOverview {
+      @include panel;
+      @include row;
+      grid-area: generalOverview;
+      align-items: center;
+      justify-content: space-evenly;
+
+      .generalOverviewSection {
+        @include col;
+        height: 100%;
+        width: 350px;
+        padding: 0px 30px 0px 30px;
+        align-items: center;
+        justify-content: center;
+        border-left: 2px solid #eee;
+        border-right: 2px solid #eee;
+
+        svg {
+          height: 24px
+        }
+      }
+    }
+
+    .ticketOverview {
+      @include panel;
+      @include col;
+      align-items: center;
+      justify-content: center;
+      grid-area: ticketOverview;
+
+      .pieWrapper {
+        margin-top: calc(var(--app-margin)*2);
+      }
+
+      .statusMap {
+        @include row;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        margin-top: var(--app-margin);
+
+        .statusContainer {
+          @include row;
+          align-items: center;
+          justify-content: center;
+          margin-left: var(--app-margin);
+          font-size: 14px;
+
+          .status {
+            @include statusesBackground;
+            width: 15px;
+            height: 15px;
+            padding: 0;
+            margin-left: calc(var(--app-gap)/3);
+          }
+        }
+      }
+    }
+
+    .workspacesOverTimeBar {
+      @include panel;
+      @include col;
+      grid-area: workspaceOverview;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+}

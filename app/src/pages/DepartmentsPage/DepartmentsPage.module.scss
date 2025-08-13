@@ -1,0 +1,9 @@
+@import '@/styles/mixins.scss';
+
+.departmentsPage {
+  h1 {
+    @include row;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+}

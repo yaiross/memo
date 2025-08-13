@@ -1,0 +1,56 @@
+@import '@/styles/mixins.scss';
+
+.workspaceSelector {
+  width: 100%;
+  position: relative;
+
+  .workspace {
+    @include grid;
+    width: 100%;
+    grid-template-rows: 1fr;
+    grid-template-columns: 40px 55% 20px;
+    grid-column-gap: 10px;
+    align-items: center;
+    cursor: pointer;
+    padding: calc(var(--app-padding) / 2);
+
+    &:hover {
+      background-color: var(--panel-hover-color);
+    }
+
+    .icon {
+      height: 40px;
+      width: 40px;
+      border-radius: var(--app-border-radius);
+
+      &.active {
+        border: 2px solid rgb(175, 175, 175);
+      }
+    }
+
+    .context {
+      @include col;
+
+      .workspaceTitle {
+        @include ellipsis;
+        max-width: 100%;
+
+        &.active {
+          font-weight: bold;
+        }
+      }
+
+      .departmentTitle {
+        @include ellipsis;
+        max-width: 100%;
+        font-size: 14px;
+      }
+    }
+
+    .arrowIcon {
+      font-size: 14px;
+      color: var(--text-color);
+      cursor: pointer;
+    }
+  }
+}

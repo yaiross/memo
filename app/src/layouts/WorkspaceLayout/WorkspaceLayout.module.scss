@@ -1,0 +1,24 @@
+@import '@/styles/mixins.scss';
+
+.workspaceRouter {
+  @include col;
+  height: 100%;
+
+  .mainContent {
+    @include grid;
+    flex: 1;
+    grid-template-columns: 10% 89%;
+    grid-column-gap: 1%;
+    background-color: var(--bg-color-primary);
+    overflow: hidden;
+
+    .page {
+      @include col;
+      height: 100%;
+      overflow-y: auto;
+      padding: var(--app-padding);
+      background-color: var(--bg-color-secondary);
+      border-radius: 0 var(--app-border-radius) 0 0;
+    }
+  }
+}

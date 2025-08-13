@@ -1,0 +1,21 @@
+@import '@/styles/mixins.scss';
+
+.notFoundPage {
+  @include center;
+  height: 100%;
+  flex-direction: column;
+  user-select: none;
+
+  a {
+    color: var(--secondary-color);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  svg {
+    font-size: 72px;
+  }
+}

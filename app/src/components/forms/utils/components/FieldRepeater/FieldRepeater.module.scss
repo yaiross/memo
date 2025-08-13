@@ -1,0 +1,25 @@
+@import '@/styles/mixins.scss';
+
+.fieldRepeater {
+  .header {
+    font-weight: 600;
+  }
+
+  .wrapper {
+    @include col;
+    border-radius: 8px;
+    margin-top: 6px;
+    position: relative;
+
+    .plus {
+      width: fit-content;
+      color: #0071e3;
+      font-weight: 600;
+      cursor: pointer;
+
+      &:hover {
+        color: rgb(12, 80, 148);
+      }
+    }
+  }
+}

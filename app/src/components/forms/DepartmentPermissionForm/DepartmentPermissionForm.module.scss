@@ -1,0 +1,63 @@
+@import '@/styles/mixins.scss';
+
+.departmentPermissionForm {
+  @include col;
+  width: 700px;
+  max-height: 800px;
+  gap: calc(var(--app-gap) / 4);
+
+  .title {
+    font-weight: 700;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .headerWrapper {
+    @include row;
+    justify-content: space-between;
+
+    .directions {
+      color: var(--text-color-weak);
+    }
+
+    .checkMiButton {
+      border-radius: var(--app-border-radius);
+    }
+  }
+
+  .permissions {
+    @include col;
+    max-height: 800px;
+    overflow: auto;
+    min-height: 400px;
+
+    .permission {
+      .entry {
+        @include row;
+        position: relative;
+        gap: 12px;
+
+        .soldierDetail {
+          @include row;
+          position: absolute;
+          top: 50%;
+          right: 375px;
+          gap: calc(var(--app-gap) / 2);
+          transform: translateY(-50%);
+          align-items: center;
+          justify-content: center;
+
+          span {
+            &:first-child {
+              font-weight: bold;
+            }
+          }
+
+          svg {
+            color: green;
+          }
+        }
+      }
+    }
+  }
+}

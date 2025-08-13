@@ -1,0 +1,114 @@
+/* Tooltip */
+[tooltip],
+[tooltip-left],
+[tooltip-bottom],
+[tooltip-right] {
+  --tooltip-color: #333;
+  --tooltip-margin: 5px;
+  --tooltip-arrow-size: 6px;
+
+  position: relative;
+  font-weight: 400;
+  line-height: 14px;
+  text-transform: unset !important;
+
+  &::before,
+  &::after {
+    position: absolute;
+    display: none;
+    opacity: 0;
+    transition: 0.3s opacity;
+  }
+
+  &::before {
+    z-index: 200;
+    width: max-content;
+    max-width: 200px;
+    padding: 8px;
+    font-size: 11px !important;
+    line-height: 16px;
+    color: white;
+    text-align: center;
+    text-transform: none;
+    word-break: normal;
+    white-space: pre-line;
+    content: attr(tooltip);
+    background-color: var(--tooltip-color);
+    border-radius: 8px;
+    transform: translate(-50%);
+  }
+
+  &::after {
+    content: '';
+    border: var(--tooltip-arrow-size) solid;
+  }
+
+  &:hover::before,
+  &:hover::after {
+    display: block;
+    opacity: 1;
+  }
+
+  &[tooltip] {
+    &::before {
+      bottom: calc(100% - var(--tooltip-arrow-size) + var(--tooltip-margin));
+      left: 50%;
+      transform: translate(-50%);
+    }
+
+    &::after {
+      bottom: calc(100% - var(--tooltip-arrow-size) + var(--tooltip-margin));
+      left: 50%;
+      border-color: var(--tooltip-color) transparent transparent transparent;
+      transform: translate(-50%);
+    }
+  }
+
+  &[tooltip-right] {
+    &::before {
+      top: 50%;
+      left: calc(100% + var(--tooltip-arrow-size) + var(--tooltip-margin));
+      content: attr(tooltip-right);
+      transform: translateY(-50%);
+    }
+
+    &::after {
+      top: 50%;
+      left: calc(100% - var(--tooltip-arrow-size) + var(--tooltip-margin));
+      border-color: transparent var(--tooltip-color) transparent transparent;
+      transform: translateY(-50%);
+    }
+  }
+
+  &[tooltip-bottom] {
+    &::before {
+      top: calc(100% + var(--tooltip-arrow-size) + var(--tooltip-margin));
+      left: 50%;
+      content: attr(tooltip-bottom);
+      transform: translate(-50%);
+    }
+
+    &::after {
+      top: calc(100% - var(--tooltip-arrow-size) + var(--tooltip-margin));
+      left: 50%;
+      border-color: transparent transparent var(--tooltip-color) transparent;
+      transform: translate(-50%);
+    }
+  }
+
+  &[tooltip-left] {
+    &::before {
+      top: 50%;
+      right: calc(100% + var(--tooltip-arrow-size) + var(--tooltip-margin));
+      content: attr(tooltip-left);
+      transform: translateY(-50%);
+    }
+
+    &::after {
+      top: 50%;
+      right: calc(100% - var(--tooltip-arrow-size) + var(--tooltip-margin));
+      border-color: transparent transparent transparent var(--tooltip-color);
+      transform: translateY(-50%);
+    }
+  }
+}

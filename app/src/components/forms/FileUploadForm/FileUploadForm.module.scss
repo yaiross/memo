@@ -1,0 +1,37 @@
+@import '@/styles/mixins.scss';
+
+.fileUploadForm {
+  @include col;
+  height: 400px;
+  width: 400px;
+  gap: var(--app-gap);
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--app-border-radius);
+  border: 1.5px dashed var(--primary-color);
+
+  .uploadedFileNames {
+    @include col;
+    gap: var(--app-gap);
+
+    .filenameContainer {
+      @include row;
+      gap: var(--app-gap);
+
+      .cancelButton {
+        &:hover {
+          color: var(--error-color);
+          cursor: pointer;
+        }
+      }
+
+      .filename {
+        font-weight: 600;
+      }
+    }
+  }
+
+  .errorMessage {
+    color: var(--error-color)
+  }
+}

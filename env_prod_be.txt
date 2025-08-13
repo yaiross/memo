@@ -1,0 +1,15 @@
+# Database
+DB_PORT=5432
+DB_SERVER=localhost
+DB_DATABASE=memo
+DB_USER=postgres
+DB_PASSWORD=postgres
+
+# Server
+SERVER_PORT=5000
+CORS_ORIGIN=http://app-iaf-laka.iaf/memo
+
+# Uploads
+SQL_SERVER=SQL-IAF-LAKA
+UPLOADS_FOLDER=install
+NESTED_UPLOADS_FOLDER=memoTaskFiles

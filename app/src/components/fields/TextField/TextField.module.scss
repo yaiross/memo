@@ -1,0 +1,10 @@
+@import '@/styles/mixins.scss';
+
+.textField {
+  width: 100%;
+  color: #777;
+
+  &.autoResize {
+    overflow: hidden;
+  }
+}

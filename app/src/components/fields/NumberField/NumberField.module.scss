@@ -1,0 +1,11 @@
+@import '@/styles/mixins.scss';
+
+.numberField {
+  width: 100%;
+  min-width: 300px;
+
+  input {
+    width: 100%;
+    color: #777;
+  }
+}

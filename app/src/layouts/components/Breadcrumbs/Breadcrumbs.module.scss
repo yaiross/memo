@@ -1,0 +1,30 @@
+@import '@/styles/mixins.scss';
+
+.breadcrumbs {
+  @include row;
+  gap: 8px;
+
+  .crumb {
+    max-width: 250px;
+    font-weight: 600;
+    color: var(--text-color-weak);
+    align-items: center;
+
+    .static,
+    .dynamic {
+      @include ellipsis;
+      font-size: 16px;
+      line-height: 24px;
+      text-decoration: none;
+    }
+
+    .dynamic {
+      color: var(--primary-color);
+      cursor: pointer;
+
+      &:hover {
+        color: var(--text-color-weak);
+      }
+    }
+  }
+}

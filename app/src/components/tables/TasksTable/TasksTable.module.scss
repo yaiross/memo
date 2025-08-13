@@ -1,0 +1,79 @@
+@import '@/styles/mixins.scss';
+
+.userIcon {
+  height: 40px;
+  width: 40px;
+}
+
+.active {
+  font-weight: bold;
+  color: var(--primary-color) !important;
+}
+
+.taskType {
+  @include tag;
+  width: fit-content;
+  font-size: 14px;
+  background-color: var(--tertiary-color);
+
+  .starIcon {
+    font-size: 10px;
+    margin-left: 2px;
+  }
+}
+
+.tags {
+  @include col;
+  justify-content: center;
+
+  .tag {
+    @include tag;
+    width: fit-content;
+    font-size: 14px;
+    opacity: 0.6;
+    background-color: mediumpurple;
+
+    &:not(:first-child) {
+      margin-top: calc(var(--app-margin) / 4);
+    }
+  }
+}
+
+.priority {
+  @include col;
+
+  &>* {
+    margin: -4px;
+  }
+}
+
+.dueDateWrapper {
+  @include row;
+  width: 48px;
+  gap: 4px;
+  align-items: center;
+
+  svg {
+    height: 24px;
+    width: 24px;
+    color: var(--text-color);
+  }
+
+  .today {
+    color: var(--warning-color);
+  }
+
+  .positive {
+    color: green;
+  }
+
+  .negative {
+    color: red;
+  }
+}
+
+.assigneeWrapper {
+  @include row;
+  align-items: center;
+  gap: 12px;
+}

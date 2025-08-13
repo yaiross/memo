@@ -1,0 +1,6 @@
+@import '@/styles/mixins.scss';
+
+.actionsColumnContainer {
+  @include row;
+  gap: calc(var(--app-gap) / 2);
+}

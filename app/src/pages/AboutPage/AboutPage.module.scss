@@ -1,0 +1,61 @@
+@import '@/styles/mixins.scss';
+
+.aboutPage {
+  @include col;
+  gap: 20px;
+  justify-content: center;
+  padding: var(--app-padding);
+
+  .about {
+    width: 60%;
+    font-size: 15px;
+
+    h1 {
+      font-size: 32px;
+      font-weight: 600;
+    }
+
+    h2 {
+      margin-top: 18px;
+    }
+
+    p,
+    ul {
+      font-weight: 500;
+      margin-top: 12px;
+    }
+
+    ul {
+      li {
+        margin-top: 4px;
+      }
+
+      margin-right: 32px;
+    }
+
+    .version {
+      color: var(--text-color-weak);
+    }
+  }
+
+  .brandLogos {
+    @include row;
+    gap: var(--app-gap);
+    align-items: center;
+
+    .madorLogo {
+      height: 44px;
+      width: 100px;
+    }
+
+    .hotamLogo {
+      height: 44px;
+      width: 44px;
+    }
+
+    .iafLogo {
+      height: 44px;
+      width: 44px;
+    }
+  }
+}

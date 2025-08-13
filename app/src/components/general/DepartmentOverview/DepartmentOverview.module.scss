@@ -1,0 +1,145 @@
+@import '@/styles/mixins.scss';
+
+.departmentOverview {
+  @include panel;
+  cursor: pointer;
+
+  &.disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+
+  &:hover {
+    background-color: var(--panel-hover-color);
+  }
+
+  .header {
+    @include row;
+    padding: 6px 0;
+    align-items: center;
+    justify-content: space-between;
+
+    .name {
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .permission {
+      font-size: 12px;
+      color: #aaa;
+    }
+  }
+
+  .content {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 24px;
+    grid-row-gap: 12px;
+    padding: 12px 0;
+
+    .section {
+      text-align: center;
+      border-radius: var(--app-border-radius);
+
+      .sectionTitle {
+        font-weight: 600;
+      }
+
+      .userStat {
+        svg {
+          height: 16px;
+          width: 16px;
+          color: var(--text-color);
+        }
+
+        .statTitle {
+          font-weight: bold;
+          margin-left: 12px;
+          color: var(--text-color);
+        }
+      }
+
+      header {
+        @include row;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 12px;
+
+        .heading {
+          font-size: 14px;
+          margin-left: 6px;
+        }
+
+        .subHeading {
+          color: #bbb;
+          font-size: 12px;
+        }
+      }
+
+      .average {
+        @include col;
+
+        .number {
+          margin-bottom: 6px;
+          font-size: 56px;
+        }
+
+        .days {
+          color: #aaa;
+          font-size: 12px;
+        }
+      }
+
+      .statusMap {
+        @include row;
+        width: 100%;
+        align-items: center;
+        justify-content: space-around;
+        margin-top: 24px;
+
+        .statusContainer {
+          @include row;
+          align-items: center;
+          justify-content: center;
+          margin-left: 24px;
+          font-size: 12px;
+
+          .status {
+            @include statusesBackground;
+            padding: 0;
+            width: 10px;
+            height: 10px;
+            border-radius: 0;
+            margin-left: 6px;
+          }
+        }
+      }
+
+      .pieWrapper {
+        margin: auto;
+        text-align: center;
+        width: 100px;
+        height: 100px;
+
+        .pie {
+          width: "20px";
+        }
+      }
+    }
+
+    .noContent {
+      @include row;
+      height: 100%;
+      justify-content: center;
+      align-items: center;
+      margin-top: -30px;
+      color: #aaa;
+      font-size: 24px;
+
+      svg {
+        margin-left: 12px;
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+@import '@/styles/mixins.scss';
+
+.iconSelector {
+  &.top {
+    @include col;
+    align-items: center;
+    flex-direction: column-reverse;
+  }
+
+  &.right {
+    @include row;
+    align-items: center;
+    flex-direction: row;
+  }
+
+  &.bottom {
+    @include col;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  &.left {
+    @include row;
+    align-items: center;
+    flex-direction: row-reverse;
+  }
+
+  .iconContainer {
+    overflow: scroll;
+
+    &.top {
+      @include col;
+      align-items: center;
+      flex-direction: column-reverse;
+    }
+
+    &.right {
+      @include row;
+      align-items: center;
+      flex-direction: row;
+    }
+
+    &.bottom {
+      @include col;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    &.left {
+      @include row;
+      align-items: center;
+      flex-direction: row-reverse;
+    }
+
+    &>* {
+      margin: 8px;
+    }
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    .active {
+      border: 2px solid rgb(190, 190, 190);
+    }
+  }
+
+  .downIcon {
+    color: rgb(190, 190, 190);
+    margin-top: 8px;
+  }
+}

@@ -1,0 +1,14 @@
+@import '@/styles/mixins.scss';
+
+.filters {
+  @include row;
+
+  .fields {
+    @include row;
+
+    >* {
+      margin-left: 6px;
+    }
+
+  }
+}

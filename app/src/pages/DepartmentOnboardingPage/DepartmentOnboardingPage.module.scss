@@ -1,0 +1,29 @@
+@import '@/styles/mixins.scss';
+
+.departmentOnboardingPage {
+  @include row;
+  height: 100%;
+
+  .info {
+    @include center;
+    @include col;
+    flex: 1;
+    background-color: var(--theme-grey-color);
+
+    h1 {
+      &:first-child {
+        font-size: 38px;
+      }
+
+      margin-bottom: 24px;
+    }
+
+    .departmentTitle {
+      margin-top: 12px;
+    }
+  }
+
+  .form {
+    flex: 1;
+  }
+}

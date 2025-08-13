@@ -1,0 +1,59 @@
+@import '@/styles/mixins.scss';
+
+.statusSelector {
+  --border-radius: 4px;
+  @include row;
+  @include statusesBackground;
+  align-items: center;
+  padding: 8px 6px;
+  width: 90px;
+  font-size: 14px;
+  font-weight: 500;
+  color: white;
+  display: inline-block;
+  text-align: center;
+  white-space: nowrap;
+  position: relative;
+  user-select: none;
+  cursor: pointer;
+  border-radius: var(--border-radius);
+
+  &.wide {
+    width: 120px;
+  }
+
+  &.edit>span {
+    margin-left: 6px;
+  }
+
+  svg {
+    font-size: 12px;
+  }
+
+  .dropDown {
+    @include col;
+    position: absolute;
+    top: calc(105% + 6px);
+    width: 100%;
+    right: 50%;
+    transform: translateX(50%);
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(2px);
+
+    span {
+      @include statusesBackground;
+      padding: 8px 6px;
+      width: 120px;
+      font-size: 14px;
+      font-weight: 500;
+      color: white;
+      display: inline-block;
+      text-align: center;
+      white-space: nowrap;
+      position: relative;
+      margin-bottom: 6px;
+      cursor: pointer;
+      border-radius: var(--border-radius);
+    }
+  }
+}

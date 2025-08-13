@@ -1,0 +1,15 @@
+@import '@/styles/mixins.scss';
+
+.adminRouter {
+  @include row;
+  height: 100%;
+  width: 100%;
+
+  .page {
+    @include col;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    padding: var(--app-padding);
+  }
+}

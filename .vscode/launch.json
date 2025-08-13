@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Server (npm run dev)",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 5000,
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}/server/.env",
+      "cwd": "${workspaceFolder}/server"
+    }
+  ]
+}

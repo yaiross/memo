@@ -1,0 +1,195 @@
+@import '@/styles/mixins.scss';
+
+.tableContainer {
+  @include panel;
+  padding: 0;
+
+  .tableHeader {
+    @include row;
+    padding: 16px 10px;
+    border-right: 1px solid var(--theme-grey-color);
+    border-bottom: 1px solid var(--theme-grey-color);
+
+    .iconContainer {
+      @include row;
+      align-items: center;
+      margin-right: auto;
+
+      .link {
+        @include col;
+        width: 60px;
+        font-size: 20px;
+        text-decoration: none;
+        text-align: center;
+        cursor: pointer;
+
+        svg {
+          margin-bottom: 4px;
+          color: var(--text-color);
+        }
+
+        span {
+          font-size: 12px;
+          color: var(--text-color);
+        }
+      }
+    }
+
+    .tableHeaderButton {
+      border-radius: var(--app-border-radius);
+
+      svg {
+        font-size: 16px;
+        margin-left: 4px;
+      }
+    }
+
+    .searchField {
+      width: 200px;
+      margin-right: var(--app-margin);
+
+      input {
+        &:focus {
+          border-color: var(--theme-grey-color);
+        }
+      }
+    }
+  }
+
+  table {
+    --action-cell-width: 40px;
+    table-layout: fixed;
+    border-collapse: collapse;
+
+    thead {
+      width: 100%;
+      display: table;
+      table-layout: fixed;
+
+      .columnTitleCell {
+        text-align: start;
+        border-right: 1px solid var(--theme-grey-color);
+      }
+
+      .actionCell {
+        width: var(--action-cell-width);
+      }
+
+      tr {
+        border-bottom: 2px solid var(--theme-grey-color);
+      }
+    }
+
+    td,
+    th {
+      padding: 16px;
+      border-right: 1px solid var(--theme-grey-color);
+    }
+
+    tbody {
+      display: block;
+      overflow-y: auto;
+      overflow-x: hidden;
+
+      tr {
+        width: 100%;
+        display: table;
+        table-layout: fixed;
+        cursor: pointer;
+        border-bottom: 1px solid var(--theme-grey-color);
+
+        &:hover {
+          background-color: var(--panel-hover-color);
+        }
+
+        td {
+          color: var(--text-color);
+        }
+      }
+
+      .actionCell {
+        position: relative;
+        width: var(--action-cell-width);
+
+        .actionIcon {
+          cursor: pointer;
+        }
+
+        .actionListDropdown {
+          @include col;
+          position: absolute;
+          top: 40%;
+          left: 65%;
+          box-shadow: var(--app-hover-box-shadow);
+          background-color: #ddd;
+          border-radius: calc(var(--app-border-radius) / 2);
+          padding: calc(var(--app-padding) / 4);
+          gap: 4px;
+
+          .actionOption {
+            @include row;
+            width: 100px;
+            padding: 4px 8px 4px 8px;
+            align-items: center;
+            gap: calc(var(--app-padding) / 4);
+            background-color: white;
+            border-radius: calc(var(--app-border-radius) / 2);
+
+            &:hover {
+              background-color: var(--theme-grey-color);
+            }
+
+            svg {
+              width: 12px;
+              height: 12px;
+            }
+          }
+
+          .sendTo {
+            @include row;
+            align-items: center;
+            justify-content: space-between;
+            direction: ltr;
+            padding: 4px 8px 4px 8px;
+            font-size: 12px;
+
+            svg {
+              width: 14px;
+              height: 14px;
+            }
+          }
+        }
+      }
+
+      .actions {
+        @include row;
+        justify-content: center;
+
+        .action {
+          padding: 6px 16px;
+          font-size: 14px;
+          margin-left: 6px;
+        }
+      }
+    }
+  }
+
+  .noContent {
+    @include panel;
+    @include col;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    color: #aaa;
+    font-size: 24px;
+    min-height: 300px;
+
+    svg {
+      margin-left: 12px;
+    }
+  }
+
+  .loading {
+    color: var(--secondary-color);
+  }
+}

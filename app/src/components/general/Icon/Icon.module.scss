@@ -1,0 +1,24 @@
+@import '@/styles/mixins.scss';
+
+.icon {
+  @include center;
+  height: 52px;
+  width: 52px;
+  font-weight: 500;
+  user-select: none;
+  color: white;
+  border-radius: 50%;
+  box-sizing: border-box;
+
+  &.dynamic {
+    cursor: pointer;
+
+    &:hover {
+      filter: brightness(0.85);
+    }
+  }
+
+  span {
+    text-transform: uppercase;
+  }
+}

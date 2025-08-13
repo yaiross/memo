@@ -1,0 +1,35 @@
+@import '@/styles/mixins.scss';
+
+
+.tags {
+  @include col;
+  justify-content: center;
+
+  .tag,
+  .allTags,
+  .noTags {
+    @include tag;
+    width: fit-content;
+    font-size: 14px;
+    opacity: 0.6;
+    background-color: mediumpurple;
+
+    &:not(:first-child) {
+      margin-top: calc(var(--app-margin) / 4);
+    }
+  }
+
+  .allTags {
+    background-color: var(--primary-color);
+  }
+
+  .noTags {
+    background-color: var(--error-color)
+  }
+
+}
+
+.actionsColumnContainer {
+  @include row;
+  gap: calc(var(--app-gap) / 2);
+}

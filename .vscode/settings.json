@@ -1,0 +1,79 @@
+{
+  "window.zoomLevel": 1,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.compactFolders": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "files.associations": {
+    "*.js": "javascriptreact",
+    "*.jsx": "javascriptreact",
+    "*.ts": "typescriptreact",
+    "*.tsx": "typescriptreact",
+    "*.css": "css",
+    "*.scss": "scss",
+  },
+  // EDITOR
+  "editor.defaultFormatter": "vscode.typescript-language-features",
+  "editor.detectIndentation": false,
+  "editor.insertSpaces": true,
+  "editor.tabSize": 2,
+  "editor.formatOnSave": true,
+  "editor.wordWrap": "wordWrapColumn",
+  "editor.wordWrapColumn": 1000,
+  "workbench.colorCustomizations": {
+    "editor.background": "#131313",
+    "sideBar.background": "#1e1e1e",
+    "activityBar.background": "#2b2b2b",
+    "titleBar.activeBackground": "#2b2b2b"
+  },
+  // LANGUAGE
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[json][jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[javascript][javascriptreact][typescript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "javascript.suggest.autoImports": true,
+  "typescript.suggest.autoImports": true,
+  "javascript.format.semicolons": "insert",
+  "typescript.format.semicolons": "insert",
+  "javascript.preferences.quoteStyle": "double",
+  "typescript.preferences.quoteStyle": "double",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "javascript.preferences.importModuleSpecifier": "non-relative",
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+  // STYLING
+  "[css][scss]": {
+    "editor.defaultFormatter": "vscode.css-language-features"
+  },
+  "css.format.enable": true,
+  "scss.format.enable": true,
+  "css.completion.completePropertyWithSemicolon": true,
+  "scss.completion.completePropertyWithSemicolon": true,
+  "explorer.excludeGitIgnore": false,
+  "search.useGlobalIgnoreFiles": false,
+  "cSpell.words": [
+    "kasam",
+    "kasams",
+    "unprocessable",
+    "workspaces",
+    "ICONFIG",
+    "postgres",
+    "consts",
+    "consts",
+    "camelize",
+    "decamelize",
+    "kwargs",
+    "kwarg",
+    "args",
+    "arg",
+    "camelized",
+    "Onboarding",
+    "Validators",
+    "selectable"
+  ]
+}

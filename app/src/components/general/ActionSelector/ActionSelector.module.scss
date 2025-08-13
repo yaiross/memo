@@ -1,0 +1,15 @@
+@import '@/styles/mixins.scss';
+
+.actionSelector {
+  @include col;
+  gap: 2px;
+  align-items: center;
+  justify-content: center;
+
+  .dot {
+    height: 4px;
+    width: 4px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+  }
+}

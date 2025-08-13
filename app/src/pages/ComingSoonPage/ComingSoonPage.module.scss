@@ -1,0 +1,20 @@
+@import '@/styles/mixins.scss';
+
+.comingSoonPage {
+  @include col;
+  height: 100%;
+  width: 100%;
+  gap: var(--app-gap);
+  align-items: center;
+  justify-content: center;
+
+  h1 {
+    color: var(--text-color);
+  }
+
+  svg {
+    height: 32px;
+    width: 32px;
+    color: var(--text-color);
+  }
+}

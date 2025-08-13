@@ -1,0 +1,35 @@
+@import '@/styles/mixins.scss';
+
+.errorMessage {
+  @include col;
+  min-height: 300px;
+
+  header {
+    @include col;
+    align-items: center;
+    margin-bottom: 16px;
+
+    svg {
+      color: #d13e3e;
+      margin-bottom: 16px;
+      font-size: 48px;
+    }
+  }
+
+  p {
+    color: var(--text-color);
+    text-align: center;
+    line-height: 26px;
+  }
+
+  .buttons {
+    @include row;
+    margin-top: auto;
+    padding: 10px;
+
+    button {
+      width: 100%;
+      margin-left: 12px;
+    }
+  }
+}

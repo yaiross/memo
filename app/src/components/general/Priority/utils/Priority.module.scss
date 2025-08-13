@@ -1,0 +1,27 @@
+@import '@/styles/mixins.scss';
+
+.priority {
+  @include col;
+  align-items: center;
+  justify-content: center;
+
+  &>* {
+    margin: -2px;
+  }
+
+  &.low {
+    color: green;
+  }
+
+  &.medium {
+    color: gold;
+  }
+
+  &.high {
+    color: red;
+  }
+
+  &.highest {
+    color: black;
+  }
+}

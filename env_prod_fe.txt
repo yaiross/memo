@@ -1,0 +1,3 @@
+VITE_ROUTER_BASENAME=/memo
+VITE_BASE_URL=http://app-iaf-laka.iaf/memoapi/api
+VITE_SQL_SERVER_BASE_URL=http://sql-iaf-laka.iaf:8080/

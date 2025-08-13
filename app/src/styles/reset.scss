@@ -1,0 +1,75 @@
+@font-face {
+  font-family: Assistant-Regular;
+  src: url("../fonts/Assistant-Regular.ttf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-smooth: always;
+  font-family: Assistant-Regular;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  &::-webkit-scrollbar {
+    width: 12px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    border-radius: 20px;
+    border: 2.5px solid white;
+    background-color: var(--text-color);
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 24px;
+  color: var(--text-color-strong);
+}
+
+label {
+  span {
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 500;
+  }
+}
+
+select {
+  -webkit-appearance: none;
+
+  option {
+    padding: 5px;
+  }
+}
+
+textarea {
+  resize: none;
+}
+
+input,
+textarea,
+select {
+  font-family: sans-serif;
+  color: var(--text-color);
+  line-height: 20px;
+  outline: none;
+  padding: 8px 12px;
+  padding-right: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: white;
+
+  ::placeholder {
+    color: darkgray;
+  }
+}

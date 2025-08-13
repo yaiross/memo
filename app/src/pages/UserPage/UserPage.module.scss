@@ -1,0 +1,81 @@
+@import '@/styles/mixins.scss';
+
+.userPage {
+  @include col;
+  height: 80%;
+  width: 100%;
+  align-items: center;
+
+  h1 {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  .userAssignments {
+    @include row;
+    max-width: 95%;
+    padding-bottom: var(--app-padding);
+    justify-content: center;
+
+    &>* {
+      margin-left: var(--app-gap);
+    }
+
+    &:last-child {
+      margin-left: 0;
+    }
+
+    .assignment {
+      &>* {
+        margin-top: var(--app-gap);
+      }
+
+      .workspace {
+        border-bottom: 2px solid rgb(167, 167, 167);
+      }
+
+      .workspace,
+      .department {
+        @include row;
+        @include panel;
+        width: 100%;
+        padding: 16px 32px;
+        border-radius: 12px;
+        align-items: center;
+        cursor: pointer;
+
+        &:hover {
+          background-color: var(--panel-hover-color);
+        }
+
+        .workspaceDetails,
+        .departmentDetails {
+          @include col;
+          margin-right: 12px;
+
+          .detail {
+            @include row;
+            width: 180px;
+            justify-content: space-between;
+
+            .title {
+              @include ellipsis;
+              max-width: 120px;
+              margin-bottom: 6px;
+            }
+
+            .type {
+              font-size: 14px;
+              color: #aaa;
+            }
+          }
+
+          .permission {
+            font-size: 12px;
+            color: #aaa;
+          }
+        }
+      }
+    }
+  }
+}

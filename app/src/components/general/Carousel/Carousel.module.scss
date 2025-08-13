@@ -1,0 +1,17 @@
+@import '@/styles/mixins.scss';
+
+.carousel {
+  position: relative;
+
+  .leftButton {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+  }
+
+  .rightButton {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+  }
+}

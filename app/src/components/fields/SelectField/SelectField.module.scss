@@ -1,0 +1,21 @@
+@import '@/styles/mixins.scss';
+
+.control {
+  display: inline-block;
+  background-color: white !important;
+  outline: none !important;
+  width: 100%;
+  min-width: 300px;
+  border: 1px solid #ddd !important;
+  border-radius: 8px !important;
+}
+
+.option {
+  width: 100%;
+  min-width: 300px;
+}
+
+.menu {
+  padding: 0 !important;
+  margin-top: 1px !important;
+}
